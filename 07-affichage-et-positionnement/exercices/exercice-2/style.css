@@ -1,0 +1,30 @@
+.e {
+    width: 80px;
+    height: 40px;
+    padding: 10px;
+    margin: 10px;
+    background: #ffc9c9;
+}
+
+.g1 .e{
+    display: inline;
+}
+
+.g2 .e{
+    display: inline-block;
+}
+
+.g3 .e{
+    display: block;
+}
+
+.menu .lien{
+    display: inline;
+}
+
+.menu .lien a{
+    display: inline-block;
+    height: 40px;
+    width: 80px;
+    background: goldenrod;
+}

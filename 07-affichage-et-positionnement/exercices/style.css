@@ -1,0 +1,15 @@
+.a {
+    display: block;
+    width: 200px;
+    height: 50px;
+    margin: 20px;
+    background: #ffe066;
+}
+.b {
+    padding: 15px;
+    background: #a5d8ff;
+}
+.c, .d {
+    height: 40px;
+    background: #d3f9d8;
+}
