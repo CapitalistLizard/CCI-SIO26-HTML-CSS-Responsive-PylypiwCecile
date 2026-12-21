@@ -1,0 +1,60 @@
+/* Le padding et la bordure sont inclus dans la largeur :
+   width: 100% + padding ne dépasse plus du viewport */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.bandeau {
+    width: 100%;
+    padding: 20px 5%;
+    background: #1d3557;
+    color: #fff;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;          /* les liens passent à la ligne si besoin */
+    gap: 12px 24px;
+}
+
+.menu a {
+    color: #fff;              /* plus de largeur fixe : chaque lien prend la place de son texte */
+}
+
+.page {
+    width: 90%;               /* s'adapte au viewport */
+    max-width: 1100px;        /* mais ne dépasse pas l'ancienne largeur sur grand écran */
+    margin: 0 auto;
+}
+
+.photo {
+    display: block;
+    width: 100%;              /* jamais plus large que son conteneur */
+    max-width: 900px;         /* garde la taille d'origine au maximum */
+    height: auto;             /* hauteur calculée selon les proportions : pas de déformation */
+}
+
+.activites {
+    display: flex;
+    flex-wrap: wrap;          /* les cartes passent à la ligne si besoin */
+    gap: 20px;
+}
+
+.carte {
+    flex: 1 1 250px;          /* base de 250px, peut grandir ou rétrécir */
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.pied {
+    width: 100%;
+    padding: 20px 5%;
+    background: #eee;
+}

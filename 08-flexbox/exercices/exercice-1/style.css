@@ -1,0 +1,11 @@
+.rangee { /*Conteneur flex*/
+    border: 2px dashed #888;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+}
+.bloc {/*éléments flex*/
+    width: 150px;
+    height: 80px;
+    background: #74c0fc;
+}

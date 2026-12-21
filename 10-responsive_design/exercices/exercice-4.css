@@ -1,0 +1,22 @@
+/* Exercice 4 : grille des activités (à charger après style-responsive.css) */
+
+/* Par défaut (moins de 600px) : 1 colonne */
+.activites {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+/* De 600px à 899px : 2 colonnes */
+@media (min-width: 600px) {
+    .activites {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 900px et plus : 3 colonnes */
+@media (min-width: 900px) {
+    .activites {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
