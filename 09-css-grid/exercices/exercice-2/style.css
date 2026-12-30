@@ -1,0 +1,30 @@
+.conteneur {
+    width: 400px;
+    gap: 20px;
+    margin-bottom: 24px;
+    outline: 2px dashed #888;
+}
+.conteneur div {
+    background: #fde8c8;
+    padding: 8px;
+}
+
+.a{
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+}
+
+.b{
+    display: grid;
+    grid-template-columns: repeat(3, 33%);
+}
+
+.c{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.d{
+    display: grid;
+    grid-template-columns: 200px 1fr 2fr;
+}

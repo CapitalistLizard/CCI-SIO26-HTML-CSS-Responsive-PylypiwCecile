@@ -1,3 +1,9 @@
+.grille{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+}
+
 .carte {
     background: #e9f1fb;
     border: 1px solid #1d3557;
