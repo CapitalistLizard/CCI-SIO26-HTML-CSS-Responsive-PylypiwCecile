@@ -1,0 +1,12 @@
+.galerie {
+    display: gird;
+    grid-template-column: repeat(3 1fr);
+    gap: 20;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.photo {
+    background: #f1faee;
+    padding: 16px;
+}

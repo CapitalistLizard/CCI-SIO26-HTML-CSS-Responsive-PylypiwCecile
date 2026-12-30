@@ -1,0 +1,11 @@
+.grille{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.carte {
+    background: #e9f1fb;
+    border: 1px solid #1d3557;
+    padding: 16px;
+}
