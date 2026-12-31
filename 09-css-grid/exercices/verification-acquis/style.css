@@ -1,0 +1,11 @@
+.tableau{
+    width: 960px;
+    display: grid;
+    grid-template-columns: 200px repeat(3, 1fr);
+    gap: 16px;
+}
+
+.cellule{
+    background: #ffb3ff;
+    padding: 16px;
+}
